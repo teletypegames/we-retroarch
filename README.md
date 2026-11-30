@@ -382,7 +382,7 @@ config edit:
 see `warpstore.resolve_for_host` — but for a `package` they never need to be: it
 is data for an emulator, identical on every machine.
 
-The other WarpEngine platforms (`ebitengine`, `love`, `godot`, `bevy`, `phaser`)
+The other WarpEngine platforms (`ebitengine`, `love`, `godot`, `phaser`)
 ship web builds and per-OS native archives. No libretro core runs those, so this
 engine cannot serve them; on Batocera they install as Ports instead.
 
