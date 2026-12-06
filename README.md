@@ -362,6 +362,9 @@ calls it `cartridge`, and the store reads both. A machine's own `config.json` th
 still says `"kind": "cartridge"` is rewritten to `package` on the first run of
 this engine (we-core 2.0.0) and saved back.
 
+The engine reads WECP api up to 9 (we-core 2.1.0): the `GET /api/software`
+envelope has the same shape in all of them.
+
 The catalog's store config (`/api/stores/retroarch/config.json`) names each core from
 the WarpEngine platform's libretro core, the same one its web player loads; the table is
 the built-in default for a config without one.
