@@ -40,7 +40,7 @@ except ImportError:
              "engine (https://git.teletypegames.org/engines/we-core)")
 from warpstore import debug, die, log
 
-VERSION = "2.1.0"
+VERSION = "2.2.0"
 
 # The playlist format version RetroArch writes today. Bump only after checking
 # what a current RetroArch produces — the field is how it decides how to read
@@ -98,7 +98,12 @@ DEFAULT_CONFIG = {
         "icon": None,
     },
     "catalog": {
-        "statuses": ["released", "archived"],
+        # Which titles the store lists. The catalog applies its "clients" rule;
+        # allow/deny ("tag:value", passed on unread) narrow the store itself.
+        # The store counts on no status or category: another catalog may have neither.
+        "audience": "clients",
+        "allow": [],
+        "deny": [],
         "owner_id": None,
         "only": [],
         "exclude": [],
